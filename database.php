@@ -1,6 +1,6 @@
 <?php
 // Name: Ammar Alghamdi
-// Student ID: XXXXXXX
+// Student ID: 2335805
 // Lab 10 - Part 3: Connect to the database and list all databases
 
 $host = "localhost";

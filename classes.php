@@ -1,6 +1,6 @@
 <?php
 // Name: Ammar Alghamdi
-// Student ID: XXXXXXX
+// Student ID: 2335805
 // Lab 10 - Part 2: Person and Professor classes
 
 class Person
